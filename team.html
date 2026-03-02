@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Team Checker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">Intramurals SY 2025-2026</div>
+
+    <div class="nav-right">
+        <a href="index.html">Sign Up</a>
+        <a href="team.html">Team Checker</a>
+        <a href="players.html">Players</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<h1>Check Your Team</h1>
+
+<label>Registered Online?</label>
+<select id="registered">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+<label>Medical Clearance?</label>
+<select id="medical">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+<label>Grade</label>
+<select id="grade">
+<option>Grade 7</option>
+<option>Grade 8</option>
+<option>Grade 9</option>
+<option>Grade 10</option>
+</select>
+
+<label>Section</label>
+<select id="section">
+<option>Ruby</option>
+<option>Emerald</option>
+<option>Sapphire</option>
+<option>Topaz</option>
+<option>Jade</option>
+</select>
+
+<button py-click="check_team">Check Team</button>
+
+<div id="team_result"></div>
+
+</div>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>

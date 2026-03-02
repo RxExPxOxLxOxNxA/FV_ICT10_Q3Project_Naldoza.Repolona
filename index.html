@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Intramurals Sign Up</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">Intramurals SY 2025-2026</div>
+
+    <div class="nav-right">
+        <a href="index.html">Sign Up</a>
+        <a href="team.html">Team Checker</a>
+        <a href="players.html">Players</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<h1>Create Account</h1>
+
+<input type="text" id="username" placeholder="Enter Username">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button py-click="create_account">Create Account</button>
+
+<div id="result"></div>
+
+</div>
+
+<script type="py" src="main.py"></script>
+
+</body>
+</html>
